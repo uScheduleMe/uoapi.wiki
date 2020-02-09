@@ -1,4 +1,4 @@
-```python
+```json
 {
   "subjects": [
     {
